@@ -21,3 +21,4 @@ generic-service:
       - unilink_staff
       - probation # for production staff
       - mod-platform-live
+      - moj_cloud_platform # for health and info population in developer portal
