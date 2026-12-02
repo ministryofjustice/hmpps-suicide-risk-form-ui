@@ -23,3 +23,4 @@ generic-service:
       - digital_staff_and_mojo
       - unilink_staff
       - mod-platform-live
+      - internal
